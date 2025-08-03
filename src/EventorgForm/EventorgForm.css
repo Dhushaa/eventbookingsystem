@@ -1,0 +1,59 @@
+ .org-form-container {
+  max-width: 450px;
+  margin: 80px auto; /* Pushes form down */
+  padding: 30px;
+  background: linear-gradient(to right, #e0f7fa, #fff);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.org-form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+.org-form-container input,
+.org-form-container textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s ease-in-out;
+}
+
+.org-form-container input:focus,
+.org-form-container textarea:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.org-form-container textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.org-form-container .buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.org-form-container button {
+  width: 48%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.org-form-container button:hover {
+ background-color: #2980b9;
+}

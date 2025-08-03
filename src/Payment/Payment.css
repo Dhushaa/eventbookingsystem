@@ -1,0 +1,128 @@
+.payment-container {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: #e6f0ff;
+  height: 100vh;
+}
+
+.payment-box {
+  display: flex;
+  width: 1000px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.left-section, .right-section {
+  flex: 1;
+  padding: 40px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2b60ff;
+}
+
+.timer span {
+  background: #000;
+  color: #fff;
+  padding: 4px 8px;
+  margin: 0 2px;
+  border-radius: 4px;
+}
+
+form {
+  margin-top: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.expiry-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.expiry-inputs input {
+  width: 60px;
+  text-align: center;
+}
+
+.pay-btn {
+  width: 100%;
+  background: #2b60ff;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pay-btn:hover {
+  background: #1f4ed8;
+}
+
+.card-preview {
+  background: #f2f6ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.card-details p {
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.summary p {
+  margin: 8px 0;
+}
+
+.total-pay {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #ccc;
+}
+
+.total-pay h2 {
+  font-size: 28px;
+  margin: 10px 0 0;
+  color: #2b60ff;
+}
+
+.total-pay span {
+  font-size: 14px;
+  color: #666;
+}

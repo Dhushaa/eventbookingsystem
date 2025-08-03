@@ -1,0 +1,20 @@
+/* Receipt.css */
+
+.receipt-container {
+  padding: 40px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #f5f7fa;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-container h2 {
+  color: #2C3E50;
+  margin-bottom: 20px;
+}
+
+.receipt-container p {
+  font-size: 16px;
+  margin: 8px 0;
+}
